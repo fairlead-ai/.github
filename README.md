@@ -1,0 +1,1 @@
+Your agent is stuck on your desk. Your phone has the scanner, the camera, the mic, the GPS. Fairlead connects the two. Tap an action and it runs. When it hits a decision it can't make alone, it asks you, and the question lands as a real control, not a wall of text. Self-hosted, native iOS and Android, nothing to sign up for.
